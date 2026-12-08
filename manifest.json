@@ -5,7 +5,6 @@
   "images/pdf_icon.png": "网站专属素材/通用/pdf_icon.png",
   "images/学院logo.png": "标志与校徽/学院logo.png",
   "images/lab_logo_txt.png": "标志与校徽/lab_logo_txt.png",
-  "images/team_photo.jpg": "实验室合照/team_photo.jpg",
   "images/mapsjtu-logo.png": "联系方式/mapsjtu-logo.png",
   "images/location_logo.png": "联系方式/location_logo.png",
   "images/lab_logo.png": "标志与校徽/lab_logo.png",
@@ -29,7 +28,6 @@
   "images/team/杨瑞.jpg": "团队成员/杨瑞.jpg",
   "images/team/纪文呈宇.jpg": "团队成员/纪文呈宇.jpg",
   "images/team/李文博.png": "团队成员/李文博.png",
-  "images/team/alumni_group_2.jpg": "实验室合照/alumni_group_2.jpg",
   "images/team/肖俊凯.jpg": "团队成员/肖俊凯.jpg",
   "images/team/卢俊国.jpg": "团队成员/卢俊国.jpg",
   "images/team/刘文庭.jpg": "团队成员/刘文庭.jpg",
@@ -47,7 +45,6 @@
   "images/team/王浩天.jpg": "团队成员/王浩天.jpg",
   "images/team/黄天扬.png": "团队成员/黄天扬.png",
   "images/team/段泽众.jpg": "团队成员/段泽众.jpg",
-  "images/team/alumni_group_1.jpg": "实验室合照/alumni_group_1.jpg",
   "images/team/朱震.jpg": "团队成员/朱震.jpg",
   "images/team/王一多.jpg": "团队成员/王一多.jpg",
   "images/team/李嘉晨.png": "团队成员/李嘉晨.png",
@@ -59,5 +56,7 @@
   "posters/多机对抗技术封面.png": "科研项目/多机对抗技术/多机对抗技术封面.png",
   "posters/bipedal_robot.png": "科研项目/双足机器人/bipedal_robot.png",
   "academic/favicon.svg": "网站专属素材/academic/favicon.svg",
-  "spacelab/favicon.svg": "网站专属素材/spacelab/favicon.svg"
+  "spacelab/favicon.svg": "网站专属素材/spacelab/favicon.svg",
+  "images/challenge-cup-2026.webp": "日常新闻/2026挑战杯/网页/合照1.webp",
+  "images/auto_sweeper.png": "科研项目/无人驾驶道路清洁机器人/auto_sweeper.png"
 }
